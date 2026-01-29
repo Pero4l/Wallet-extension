@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BetaSafe Wallet</title>
+  <style>
+    body { font-family: sans-serif; padding: 10px; }
+    button { margin: 5px 0; padding: 5px 10px; }
+    #output { white-space: pre-wrap; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h3>BetaSafe Wallet</h3>
+  <button id="create">Create Wallet</button>
+  <p id="address"></p>
+
+  <h4>Pending Request</h4>
+  <div id="pending" style="display:none">
+    <pre id="requestDetails"></pre>
+    <button id="approve">Approve</button>
+    <button id="reject">Reject</button>
+  </div>
+
+  <pre id="output"></pre>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
